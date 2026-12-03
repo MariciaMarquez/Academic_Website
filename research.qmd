@@ -29,6 +29,16 @@ I'm interested in how people respond to political and social events, how public 
 
 ## Completed Projects
 
+### From Persons to Proceedings
+
+[POLS 4130 COMPUTATIONAL SOCIAL SCIENCE PROJECT · FALL 2026]{.project-label}
+
+**Question** How did justices’ use of human-centered and enforcement language change across Supreme Court immigration oral arguments from 2003 to 2023?
+
+**Approach** I paired Oyez transcripts with the corresponding audio in 16 arguments. I used R to compare vocabulary and speaking time across 128 justice–case observations.
+
+[View the Research Poster and Play Audio Examples](files/from-persons-to-proceedings.html) · [Download the Poster (PDF)](files/from-persons-to-proceedings.pdf)
+
 ### The Angeleno Outlook: Ten Years of Change in How Angelenos View the LA Region and their Place in It
 [AMERICAN ASSOCIATION FOR PUBLIC OPINION RESEARCH (AAPOR) PANEL PRESENTATION · COMPLETED]{.project-label}
 

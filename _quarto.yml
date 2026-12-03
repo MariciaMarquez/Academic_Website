@@ -7,6 +7,10 @@ project:
     - "posts/*.qmd"
   resources:
     - files/research_poster.html
+    - files/from-persons-to-proceedings.html
+    - files/from-persons-to-proceedings.pdf
+    - files/from-persons-to-proceedings.png
+    - files/from-persons-to-proceedings-audio/*.wav
 # The appearance lives here. Usually leave this line alone.
 metadata-files:
   - _design/defaults.yml
