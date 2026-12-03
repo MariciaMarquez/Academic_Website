@@ -1,6 +1,6 @@
 ---
 title: "From Persons to Proceedings"
-subtitle: "A Computational Analysis of Humanizing and Enforcement Language in Supreme Court Immigration Cases, 2003–2023"
+subtitle: "**A Computational Analysis of Humanizing and Enforcement Language in Supreme Court Immigration Cases, 2003–2023**"
 author: "Maricia Marquez"
 format:
   html:
