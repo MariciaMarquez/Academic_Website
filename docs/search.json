@@ -270,7 +270,7 @@
     "href": "files/from-persons-to-proceedings.html",
     "title": "From Persons to Proceedings",
     "section": "",
-    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nDownload the print poster (PDF) · Play the audio examples"
+    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nDownload the print poster (PDF) · Play the audio examples · Compare written opinions"
   },
   {
     "objectID": "files/from-persons-to-proceedings.html#main-finding",
@@ -313,5 +313,12 @@
     "title": "From Persons to Proceedings",
     "section": "What the comparison captures",
     "text": "What the comparison captures\nThe cases cover different immigration topics across periods. Word matches show which terms appear, and listening helps explain how the justices use them. The purposive sample supports a descriptive comparison."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#opinions",
+    "href": "files/from-persons-to-proceedings.html#opinions",
+    "title": "From Persons to Proceedings",
+    "section": "From oral argument to the written opinion",
+    "text": "From oral argument to the written opinion\nFor the four cases in my original proposal, I applied the same dictionaries to the justices’ oral remarks and the lead written opinions. I excluded the syllabi and separate opinions. The figures report matches per 1,000 words so documents of different lengths can be compared.\nEnforcement vocabulary appeared more frequently in the written opinion in all four cases. The largest gap was in Arizona v. United States, where the rate rose from 8.7 in oral argument to 20.6 in the opinion. Human-centered language varied by case. The two formats serve different purposes, and this four-case comparison is exploratory.\n\n\nOral argument versus written opinion\n\n\n\nMost frequent dictionary terms in the opinions\n\n\n\nWritten opinion sources · Arizona v. United States · DHS v. Regents · Biden v. Texas · United States v. Texas\n\nSource · Oyez oral argument audio and synchronized transcripts"
   }
 ]

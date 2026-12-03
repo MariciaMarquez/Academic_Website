@@ -31,16 +31,17 @@ main.content { width: 100%; max-width: none; margin: 0 !important; }
 .poster-panel audio { display: block; width: 100%; }
 .poster-panel table { font-size: .9rem; width: 100%; }
 .poster-panel img { display: block; height: auto; width: 100%; }
+.opinion-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.8rem, 1.8vw, 1.6rem); margin-bottom: 1rem; }
 .poster-source { margin-top: 1.2rem; font-size: .94rem; }
 @media (max-width: 1000px) { .poster-grid { grid-template-columns: 1fr 1fr; } .poster-panel:last-child { grid-column: 1 / -1; } }
-@media (max-width: 660px) { .poster-grid { grid-template-columns: 1fr; } }
+@media (max-width: 660px) { .poster-grid, .opinion-grid { grid-template-columns: 1fr; } }
 @media print { .poster-grid { grid-template-columns: 1fr 1.24fr 1.12fr; } audio { display: none; } }
 </style>
 ```
 
 POLS 4130 Computational Social Science · Loyola Marymount University
 
-[Download the print poster (PDF)](from-persons-to-proceedings.pdf) · [Play the audio examples](#listen)
+[Download the print poster (PDF)](from-persons-to-proceedings.pdf) · [Play the audio examples](#listen) · [Compare written opinions](#opinions)
 
 ::: {.poster-finding}
 **Enforcement language was most frequent in the earliest group of cases.** It rebounded after 2016, while human-centered language declined from its 2010–2016 peak.
@@ -119,6 +120,28 @@ Elena Kagan · *United States v. Texas* · 27:19.15–27:27.37 in the recording
 “Person” appears in the same turn as “removal.” [Full argument on Oyez](https://www.oyez.org/cases/2022/22-58).
 :::
 ::::
+
+## From oral argument to the written opinion {#opinions}
+
+For the four cases in my original proposal, I applied the same dictionaries to the justices’ oral remarks and the lead written opinions. I excluded the syllabi and separate opinions. The figures report matches per 1,000 words so documents of different lengths can be compared.
+
+**Enforcement vocabulary appeared more frequently in the written opinion in all four cases.** The largest gap was in *Arizona v. United States*, where the rate rose from 8.7 in oral argument to 20.6 in the opinion. Human-centered language varied by case. The two formats serve different purposes, and this four-case comparison is exploratory.
+
+:::: {.opinion-grid}
+::: {.poster-panel}
+### Oral argument versus written opinion
+
+![](opinion_vs_argument.png){fig-alt="Paired dot plots for four cases. Written opinions have higher enforcement rates in all four, with the largest gap in Arizona v. United States."}
+:::
+
+::: {.poster-panel}
+### Most frequent dictionary terms in the opinions
+
+![](opinion_top_terms.png){fig-alt="Enforcement, aliens, alien, and removal are the leading enforcement matches. Person is the most frequent human-centered match."}
+:::
+::::
+
+**Written opinion sources** · [Arizona v. United States](https://www.law.cornell.edu/supct/pdf/11-182.pdf) · [DHS v. Regents](https://www.supremecourt.gov/opinions/19pdf/18-587_5ifl.pdf) · [Biden v. Texas](https://www.supremecourt.gov/opinions/21pdf/21-954_7l48.pdf) · [United States v. Texas](https://www.supremecourt.gov/opinions/22pdf/22-58_i425.pdf)
 
 ::: {.poster-source}
 Source · [Oyez oral argument audio and synchronized transcripts](https://www.oyez.org/history)
