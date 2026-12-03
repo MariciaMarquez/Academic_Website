@@ -264,5 +264,54 @@
     "title": "Home",
     "section": "Let’s connect",
     "text": "Let’s connect\nI’m always interested in connecting with people working across research, public policy, law, and civic engagement.\nEmail · LinkedIn · Resume"
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html",
+    "href": "files/from-persons-to-proceedings.html",
+    "title": "From Persons to Proceedings",
+    "section": "",
+    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nDownload the print poster (PDF) · Play the audio examples"
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#main-finding",
+    "href": "files/from-persons-to-proceedings.html#main-finding",
+    "title": "From Persons to Proceedings",
+    "section": "Main finding",
+    "text": "Main finding\nEnforcement language was most frequent in the earliest group of cases. It rebounded after 2016, while human-centered language declined from its 2010–2016 peak."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#question-and-data",
+    "href": "files/from-persons-to-proceedings.html#question-and-data",
+    "title": "From Persons to Proceedings",
+    "section": "Question and data",
+    "text": "Question and data\nHow did justices’ language change across immigration oral arguments? I examined 16 Oyez arguments, 2,437 aligned speaking turns, and 128 justice–case pairs."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#how-text-and-audio-connect",
+    "href": "files/from-persons-to-proceedings.html#how-text-and-audio-connect",
+    "title": "From Persons to Proceedings",
+    "section": "How text and audio connect",
+    "text": "How text and audio connect\nIn R, I counted terms such as family and rights, and custody and removal. I used the same turns’ audio intervals to measure how much time justices spent speaking in turns with a dictionary match. Turns with both kinds of words contribute to both audio shares."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#results",
+    "href": "files/from-persons-to-proceedings.html#results",
+    "title": "From Persons to Proceedings",
+    "section": "Results",
+    "text": "Results\n\n\n\nBar chart of median dictionary matches per 1,000 words. Human-centered rates by period were 3.1, 5.8, and 2.6. Enforcement rates were 9.2, 1.7, and 2.3.\n\n\n\nTime in the recording\nMedian case share of justice audio in turns with a dictionary match.\n\n\n\nArgument period\nHuman-centered\nEnforcement\n\n\n\n\n2003–2009\n21.9%\n42.2%\n\n\n2010–2016\n27.1%\n8.2%\n\n\n2017–2023\n16.6%\n14.9%"
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#listen",
+    "href": "files/from-persons-to-proceedings.html#listen",
+    "title": "From Persons to Proceedings",
+    "section": "Listen to the arguments",
+    "text": "Listen to the arguments\nThese excerpts show how the two dictionaries apply to real speaking turns.\n\nFamily relationships\nJohn G. Roberts, Jr. · Kerry v. Din · 28:18.71–28:28.56 in the recording\n\n\nOkay. So it’s spouses. It’s parents. I suppose it’s children as well, right? If the parent is – is the one who’s being denied access, a child in the United States to be able to get –\n\nParents and children appear in a question about visa access. Full argument on Oyez.\n\n\nCustody and removal\nRuth Bader Ginsburg · Demore v. Kim · 55:31.35–55:40.99 in the recording\n\n\nThe statute directs custody when the alien is released from criminal custody, and not at some later time, not at the time of the issuance of a removal order.\n\nJustice Ginsburg discusses when the statute requires custody. Full argument on Oyez.\n\n\nBoth dictionaries in one turn\nElena Kagan · United States v. Texas · 27:19.15–27:27.37 in the recording\n\n\nAnd the question is does this statute force you to apprehend the person once you’ve initiated removal proceedings as to that person.\n\n“Person” appears in the same turn as “removal.” Full argument on Oyez."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#what-the-comparison-captures",
+    "href": "files/from-persons-to-proceedings.html#what-the-comparison-captures",
+    "title": "From Persons to Proceedings",
+    "section": "What the comparison captures",
+    "text": "What the comparison captures\nThe cases cover different immigration topics across periods. Word matches show which terms appear, and listening helps explain how the justices use them. The purposive sample supports a descriptive comparison."
   }
 ]

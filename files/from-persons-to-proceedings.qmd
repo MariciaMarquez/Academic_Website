@@ -1,0 +1,125 @@
+---
+title: "From Persons to Proceedings"
+subtitle: "A Computational Analysis of Humanizing and Enforcement Language in Supreme Court Immigration Cases, 2003–2023"
+author: "Maricia Marquez"
+format:
+  html:
+    page-layout: full
+    toc: false
+    embed-resources: true
+---
+
+```{=html}
+<style>
+#quarto-header, #quarto-footer, .quarto-secondary-nav, #quarto-margin-sidebar { display: none !important; }
+body.nav-fixed { padding-top: 0 !important; }
+body { background: #f4f6f6; color: #162636; font-family: "Avenir Next", Arial, sans-serif; }
+#quarto-content { display: block; max-width: 1540px; margin: 0 auto; padding: clamp(1rem, 3vw, 3rem); }
+main.content { width: 100%; max-width: none; margin: 0 !important; }
+#title-block-header { padding: 0 0 1.2rem; margin: 0 0 1.2rem; border-bottom: 5px solid #00766f; }
+#title-block-header .title { font-size: clamp(2.5rem, 5vw, 4.3rem); line-height: 1.06; }
+#title-block-header .subtitle { font-size: clamp(1.15rem, 2vw, 1.55rem); }
+.poster-finding { background: #e2efee; padding: .75rem 1rem; margin: 1.2rem 0; }
+.poster-finding p { margin: 0; }
+.poster-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr) minmax(0, 1.12fr); gap: clamp(.8rem, 1.8vw, 1.6rem); align-items: start; }
+.poster-panel { padding: clamp(.8rem, 1.5vw, 1.3rem); background: #fff; line-height: 1.45; }
+.poster-panel h2 { border-bottom: 2px solid #d9e6e5; padding-bottom: .4rem; margin: 1.1rem 0 .65rem; color: #00665e; font-size: 1.4rem; }
+.poster-panel h2:first-child { margin-top: 0; }
+.poster-panel h3 { margin: .9rem 0 .4rem; font-size: 1.05rem; }
+.poster-panel p, .poster-panel blockquote { margin: .45rem 0 .85rem; }
+.poster-panel blockquote { font-size: .92rem; border-left: 3px solid #00766f; }
+.poster-panel audio { display: block; width: 100%; }
+.poster-panel table { font-size: .9rem; width: 100%; }
+.poster-panel img { display: block; height: auto; width: 100%; }
+.poster-source { margin-top: 1.2rem; font-size: .94rem; }
+@media (max-width: 1000px) { .poster-grid { grid-template-columns: 1fr 1fr; } .poster-panel:last-child { grid-column: 1 / -1; } }
+@media (max-width: 660px) { .poster-grid { grid-template-columns: 1fr; } }
+@media print { .poster-grid { grid-template-columns: 1fr 1.24fr 1.12fr; } audio { display: none; } }
+</style>
+```
+
+POLS 4130 Computational Social Science · Loyola Marymount University
+
+[Download the print poster (PDF)](from-persons-to-proceedings.pdf) · [Play the audio examples](#listen)
+
+::: {.poster-finding}
+**Enforcement language was most frequent in the earliest group of cases.** It rebounded after 2016, while human-centered language declined from its 2010–2016 peak.
+:::
+
+:::: {.poster-grid}
+::: {.poster-panel}
+## Question and data
+
+How did justices’ language change across immigration oral arguments? I examined 16 Oyez arguments, 2,437 aligned speaking turns, and 128 justice–case pairs.
+
+## How text and audio connect
+
+In R, I counted terms such as *family* and *rights*, and *custody* and *removal*. I used the same turns’ audio intervals to measure how much time justices spent speaking in turns with a dictionary match. Turns with both kinds of words contribute to both audio shares.
+
+## What the comparison captures
+
+The cases cover different immigration topics across periods. Word matches show which terms appear, and listening helps explain how the justices use them. The purposive sample supports a descriptive comparison.
+:::
+
+::: {.poster-panel}
+## Results
+
+![Bar chart of median dictionary matches per 1,000 words. Human-centered rates by period were 3.1, 5.8, and 2.6. Enforcement rates were 9.2, 1.7, and 2.3.](from-persons-to-proceedings-rates.png){fig-alt="Vocabulary rates by period. Human-centered rates peak in 2010–2016; enforcement rates peak in 2003–2009."}
+
+### Time in the recording
+
+Median case share of justice audio in turns with a dictionary match.
+
+| Argument period | Human-centered | Enforcement |
+|---|---:|---:|
+| 2003–2009 | 21.9% | 42.2% |
+| 2010–2016 | 27.1% | 8.2% |
+| 2017–2023 | 16.6% | 14.9% |
+:::
+
+::: {.poster-panel}
+## Listen to the arguments {#listen}
+
+These excerpts show how the two dictionaries apply to real speaking turns.
+
+### Family relationships
+
+John G. Roberts, Jr. · *Kerry v. Din* · 28:18.71–28:28.56 in the recording
+
+```{=html}
+<audio controls preload="none" aria-label="Family relationships" src="from-persons-to-proceedings-audio/human-centered.wav"></audio>
+```
+
+> Okay. So it's spouses. It's parents. I suppose it's children as well, right? If the parent is -- is the one who's being denied access, a child in the United States to be able to get --
+
+Parents and children appear in a question about visa access. [Full argument on Oyez](https://www.oyez.org/cases/2014/13-1402).
+
+### Custody and removal
+
+Ruth Bader Ginsburg · *Demore v. Kim* · 55:31.35–55:40.99 in the recording
+
+```{=html}
+<audio controls preload="none" aria-label="Custody and removal" src="from-persons-to-proceedings-audio/enforcement.wav"></audio>
+```
+
+> The statute directs custody when the alien is released from criminal custody, and not at some later time, not at the time of the issuance of a removal order.
+
+Justice Ginsburg discusses when the statute requires custody. [Full argument on Oyez](https://www.oyez.org/cases/2002/01-1491).
+
+### Both dictionaries in one turn
+
+Elena Kagan · *United States v. Texas* · 27:19.15–27:27.37 in the recording
+
+```{=html}
+<audio controls preload="none" aria-label="Both dictionaries in one turn" src="from-persons-to-proceedings-audio/mixed-language.wav"></audio>
+```
+
+> And the question is does this statute force you to apprehend the person once you've initiated removal proceedings as to that person.
+
+“Person” appears in the same turn as “removal.” [Full argument on Oyez](https://www.oyez.org/cases/2022/22-58).
+:::
+::::
+
+::: {.poster-source}
+Source · [Oyez oral argument audio and synchronized transcripts](https://www.oyez.org/history)
+:::
