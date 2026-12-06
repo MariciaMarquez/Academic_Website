@@ -80,23 +80,6 @@ I'm interested in how people respond to political and social events, how public 
 </details>
 
 <!-- OPTIONAL: add a project link with [Project title](https://your-link). -->
-### How Was Trump's Proposed Border Wall Discussed in His 2019 Tweets?
-
-[POLS 4130 TEXT ANALYSIS PROJECT · FALL 2026]{.project-label}
-
-**Question:** How was Trump's proposed border wall discussed in his 2019 tweets?
-
-**Description:** Applied dictionary-based sentiment analysis (Bing Liu lexicon) and LDA topic modeling in R to 4,469 tweets from 2019.
-
-[Open the full research poster](files/research_poster.html)
-
-<details class="portfolio-details">
-<summary>Browse the poster on this page</summary>
-
-<iframe class="document-frame" src="files/research_poster.html" title="Trump border wall tweets research poster" loading="lazy"></iframe>
-
-</details>
-
 # Publications
 ### "The Consequences of Progress: An Advanced Introduction to Colm Tóibín's 'Sleep'"
 *Criterion: Loyola Marymount University's Journal of Literature and Art* (2026)

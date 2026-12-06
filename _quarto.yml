@@ -9,7 +9,6 @@ project:
   resources:
     - files/2026_MariciaMarquez_Resume.pdf
     - files/AAPOOR2026.pdf
-    - files/research_poster.html
     - files/from-persons-to-proceedings.pdf
     - files/from-persons-to-proceedings.png
     - files/from-persons-to-proceedings-audio/*.wav

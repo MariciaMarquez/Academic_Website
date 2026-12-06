@@ -77,13 +77,13 @@ An undergraduate honors thesis investigating whether geopolitical threat rhetori
 :::
 
 ::: {.research-card}
-[POLITICAL COMMUNICATION & TEXT ANALYSIS]{.project-label}
+[LEGAL LANGUAGE & COMPUTATIONAL SOCIAL SCIENCE]{.project-label}
 
-### Analyzing Trump's 2019 Tweets
+### From Persons to Proceedings
 
-A computational text analysis project applying sentiment analysis and topic modeling to examine political communication surrounding the proposed border wall.
+I paired oral argument transcripts with audio from 16 Supreme Court immigration cases to compare human-centered and enforcement language over time.
 
-[View research poster](files/research_poster.html)
+[View the poster and play audio excerpts](files/from-persons-to-proceedings.html)
 :::
 
 :::
