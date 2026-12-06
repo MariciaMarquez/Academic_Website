@@ -170,7 +170,7 @@ Each circle shows one case and vocabulary category with at least five turns. Dia
 
 ![](poster_clip_waveforms.png){fig-alt="Three waveforms showing how the audio signal fluctuates across the Roberts, Ginsburg, and Kagan excerpts."}
 
-[Play the same three excerpts](#listen) and follow their transcripts. The waveform lets you see where the signal becomes quieter or louder as you listen. Recording levels can vary across cases, so I use the waveform to follow the timing within each excerpt.
+[Play the same three excerpts](#listen) and follow their transcripts. The waveform lets you see where the signal becomes quieter or louder as you listen. Recording levels can vary across cases, so the waveform is used to follow the timing within each excerpt.
 :::
 ::::
 
