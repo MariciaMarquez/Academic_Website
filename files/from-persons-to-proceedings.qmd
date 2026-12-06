@@ -63,6 +63,11 @@ In analyzing the text, I counted terms such as *family* and *rights*, and *custo
 ## What the comparison captures
 
 I selected cases that cover several immigration issues, including detention, visas, and enforcement policy. Those issues can shape the vocabulary the justices use. A case about detention gives the Court more reasons to say *custody*, even if the justices’ broader approach to immigration stays the same.
+
+The following four cases were used for the comparison: Arizona v. United States (2012), Department of Homeland Security v. Regents of the University of California (2020), Biden v. Texas (2022), United States v. Texas (2023).
+
+
+
 :::
 
 ::: {.poster-panel}
@@ -80,7 +85,7 @@ Median case share of justice audio in turns with a dictionary match.
 | 2010–2016 | 27.1% | 8.2% |
 | 2017–2023 | 16.6% | 14.9% |
 
-The median enforcement word rate fell from 9.2 per 1,000 words in the earliest cases to 1.7 in 2010–2016, then rose to 2.3. The share of audio in turns containing those words followed the same pattern. That tells me the early group stood out both in word choice and in how much recorded time those turns occupied.
+The median enforcement word rate fell from 9.2 per 1,000 words in the earliest cases to 1.7 in 2010–2016, then rose to 2.3. The share of audio in turns containing those words followed the same pattern. This tells us that the 2003-2009 time period stood out both in word choice and in how much recorded time those turns occupied.
 :::
 
 ::: {.poster-panel}
@@ -157,7 +162,7 @@ Counts include only the justices’ remarks. Singular and plural forms appear se
 
 ![](argument_pace.png){fig-alt="Case-level dot plot of words per minute by vocabulary category. Median pace is about 155 for human-centered-only turns, 157 for enforcement-only turns, 165 for turns with both, and 166 for turns with neither."}
 
-Each circle shows one case and vocabulary category with at least five turns. Diamonds mark medians. The medians for human-centered-only and enforcement-only turns were close, at about 155 and 157 words per minute. Pace varied substantially across cases, and only four cases had enough turns with both kinds of words to be included in that category.
+Each circle shows one case and vocabulary category with at least five turns. Diamonds mark medians. The medians for human-centered-only and enforcement-only turns were close, at about 155 and 157 words per minute. Pace varied substantially across cases, and only four cases had enough turns with both kinds of words to be included in that category. Therefore, speaking pace was not a significant finding to contextualize the justices' language differences. 
 :::
 
 ::: {.poster-panel}
@@ -177,7 +182,7 @@ Each bar shows the share of transcript words assigned to a topic by hand. Robert
 
 ## From oral argument to the written opinion {#opinions}
 
-For the four cases in my original proposal, I applied the same dictionaries to the justices’ oral remarks and the lead written opinions. I excluded the syllabi and separate opinions. The figures report matches per 1,000 words so documents of different lengths can be compared.
+For the four cases, the analysis applies dictionaries to the justices’ oral remarks and the lead written opinions. The syllabi and separate opinions were excluded and the figures report matches per 1,000 words so documents of different lengths can be compared.
 
 **Enforcement vocabulary appeared more frequently in the written opinion in all four cases.** The largest gap was in *Arizona v. United States*, where the rate rose from 8.7 in oral argument to 20.6 in the opinion. Human-centered language was less frequent in the written opinion in three cases and more frequent in *DHS v. Regents*. The written opinions state and explain the Court’s reasoning, while oral arguments record exchanges between justices and attorneys. That difference in purpose matters when interpreting the gap. The comparison covers the four original cases.
 
@@ -201,7 +206,21 @@ For the four cases in my original proposal, I applied the same dictionaries to t
 
 My results show that the language in these immigration arguments changed unevenly. Enforcement vocabulary was most common in the earliest group, fell in the middle group, and rose somewhat in the latest group. Human-centered vocabulary peaked in the middle group and declined afterward. The timing measures followed those same broad patterns. In the four-case written comparison, enforcement terms appeared more often in each opinion than in its oral argument.
 
-The audio examples also helped me interpret the counts. When Kagan says *person*, she is asking about the timing of apprehension in removal proceedings. When Roberts discusses parents and children, he is asking who can be affected by a visa denial. Those examples show why I read and listened to the surrounding turns before interpreting the dictionary totals. The findings describe these selected cases. Comparing more cases about the same immigration issue across periods would help test whether the pattern persists when the topic is held more comparable.
+The audio examples also helped me interpret the counts. When Kagan says *person*, she is asking about the timing of apprehension in removal proceedings. When Roberts discusses parents and children, he is asking who can be affected by a visa denial. Those examples show why I read and listened to the surrounding turns before interpreting the dictionary totals. The findings describe these selected cases. Comparing more cases about the same immigration issue across periods of time would help test whether the pattern persists when the topic is held more comparable.
+
+:::: {.opinion-grid}
+::: {.poster-panel}
+## Limitations
+
+I selected 16 immigration cases that cover different issues, including visas, detention, and enforcement. Those differences can affect which words the justices use, so the results describe patterns in this sample. The dictionary counts words without interpreting their role in a sentence. For example, Justice Kagan uses *person* while asking when the government must apprehend someone during removal proceedings. The written-opinion comparison covers four cases, so I treat that finding as exploratory.
+:::
+
+::: {.poster-panel}
+## Implications for analyzing law
+
+Text analysis can help identify passages worth reading more closely. Counting words showed which cases used enforcement vocabulary most frequently. Pairing the counts with audio showed how much argument time the justices spent in turns containing those words. Listening revealed how references to people and enforcement procedures can appear in the same question. For legal analysis, the method helps locate passages about people affected by a law and about what the law requires. The surrounding questions and the Court’s reasoning help explain what those patterns mean.
+:::
+::::
 
 ## Sources {#sources}
 
