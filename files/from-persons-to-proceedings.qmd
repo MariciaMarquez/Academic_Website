@@ -62,7 +62,7 @@ In R, I counted terms such as *family* and *rights*, and *custody* and *removal*
 
 ## What the comparison captures
 
-The cases cover different immigration topics across periods. Word matches show which terms appear, and listening helps explain how the justices use them. The purposive sample supports a descriptive comparison.
+I selected cases that cover several immigration issues, including detention, visas, and enforcement policy. Those issues can shape the vocabulary the justices use. A case about detention gives the Court more reasons to say *custody*, even if the justices’ broader approach to immigration stays the same.
 :::
 
 ::: {.poster-panel}
@@ -79,6 +79,8 @@ Median case share of justice audio in turns with a dictionary match.
 | 2003–2009 | 21.9% | 42.2% |
 | 2010–2016 | 27.1% | 8.2% |
 | 2017–2023 | 16.6% | 14.9% |
+
+The median enforcement word rate fell from 9.2 per 1,000 words in the earliest cases to 1.7 in 2010–2016, then rose to 2.3. The share of audio in turns containing those words followed the same pattern. That tells me the early group stood out both in word choice and in how much recorded time those turns occupied.
 :::
 
 ::: {.poster-panel}
@@ -133,7 +135,7 @@ Elena Kagan · *United States v. Texas* · 27:19.15–27:27.37 in the recording
 
 > And the question is does this statute force you to apprehend the person once you've initiated removal proceedings as to that person.
 
-“Person” appears in the same turn as “removal.” [Full argument on Oyez](https://www.oyez.org/cases/2022/22-58).
+Kagan asks when the statute requires someone to be apprehended. The dictionary counts *person* as human-centered, even though the question concerns an enforcement procedure. This clip shows how context changes what a word match can tell us. [Full argument on Oyez](https://www.oyez.org/cases/2022/22-58).
 
 </details>
 :::
@@ -147,7 +149,7 @@ Elena Kagan · *United States v. Texas* · 27:19.15–27:27.37 in the recording
 
 ![](argument_top_terms.png){fig-alt="Horizontal bars showing the five most frequent dictionary terms in each category across the 16 oral arguments."}
 
-Counts include only the justices’ remarks. Singular and plural forms appear as separate words.
+Counts include only the justices’ remarks. Singular and plural forms appear separately. The ranked terms show which words drive the category totals. A dictionary match can refer to a person, repeat wording from a statute, or describe what the government is authorized to do.
 :::
 
 ::: {.poster-panel}
@@ -155,7 +157,7 @@ Counts include only the justices’ remarks. Singular and plural forms appear as
 
 ![](argument_pace.png){fig-alt="Case-level dot plot of words per minute by vocabulary category. Median pace is about 155 for human-centered-only turns, 157 for enforcement-only turns, 165 for turns with both, and 166 for turns with neither."}
 
-Each circle shows one case and vocabulary category with at least five turns. Diamonds mark medians. The ranges overlap, and only four cases meet the cutoff for turns with both types of terms.
+Each circle shows one case and vocabulary category with at least five turns. Diamonds mark medians. The medians for human-centered-only and enforcement-only turns were close, at about 155 and 157 words per minute. Pace varied substantially across cases, and only four cases had enough turns with both kinds of words to be included in that category.
 :::
 
 ::: {.poster-panel}
@@ -163,7 +165,7 @@ Each circle shows one case and vocabulary category with at least five turns. Dia
 
 ![](poster_clip_waveforms.png){fig-alt="Three waveforms showing how the audio signal fluctuates across the Roberts, Ginsburg, and Kagan excerpts."}
 
-[Play the same three excerpts](#listen) and follow their transcripts. The waveforms show variation within each clip; recording levels may differ across cases.
+[Play the same three excerpts](#listen) and follow their transcripts. The waveform lets you see where the signal becomes quieter or louder as you listen. Recording levels can vary across cases, so I use the waveform to follow the timing within each excerpt.
 :::
 ::::
 
@@ -171,13 +173,13 @@ Each circle shows one case and vocabulary category with at least five turns. Dia
 
 ![](excerpt_topic_distribution.png){fig-alt="Stacked bars. Roberts: 100% family and visa access. Ginsburg: 62% custody and apprehension, 38% removal procedure. Kagan: 59% custody and apprehension, 41% removal procedure."}
 
-Each bar shows the share of transcript words assigned to a topic by hand. Roberts discusses family relationships in a visa case. Both Ginsburg and Kagan connect custody or apprehension to a step in the removal process. [Listen to the same excerpts](#listen) to hear those transitions.
+Each bar shows the share of transcript words assigned to a topic by hand. Roberts’s excerpt is entirely about family and visa access. In the Ginsburg and Kagan clips, about six in ten words concern custody or apprehension, with the remaining words about removal procedure. The two clips have similar topic mixes even though only Kagan’s turn contains a human-centered dictionary match. The topic chart captures what each passage is about, while the dictionary captures individual word choices. [Listen to the same excerpts](#listen) to hear those transitions.
 
 ## From oral argument to the written opinion {#opinions}
 
 For the four cases in my original proposal, I applied the same dictionaries to the justices’ oral remarks and the lead written opinions. I excluded the syllabi and separate opinions. The figures report matches per 1,000 words so documents of different lengths can be compared.
 
-**Enforcement vocabulary appeared more frequently in the written opinion in all four cases.** The largest gap was in *Arizona v. United States*, where the rate rose from 8.7 in oral argument to 20.6 in the opinion. Human-centered language varied by case. The two formats serve different purposes, and this four-case comparison is exploratory.
+**Enforcement vocabulary appeared more frequently in the written opinion in all four cases.** The largest gap was in *Arizona v. United States*, where the rate rose from 8.7 in oral argument to 20.6 in the opinion. Human-centered language was less frequent in the written opinion in three cases and more frequent in *DHS v. Regents*. The written opinions state and explain the Court’s reasoning, while oral arguments record exchanges between justices and attorneys. That difference in purpose matters when interpreting the gap. The comparison covers the four original cases.
 
 :::: {.opinion-grid}
 ::: {.poster-panel}
@@ -194,6 +196,12 @@ For the four cases in my original proposal, I applied the same dictionaries to t
 ::::
 
 **Written opinion sources** · [Arizona v. United States](https://www.law.cornell.edu/supct/pdf/11-182.pdf) · [DHS v. Regents](https://www.supremecourt.gov/opinions/19pdf/18-587_5ifl.pdf) · [Biden v. Texas](https://www.supremecourt.gov/opinions/21pdf/21-954_7l48.pdf) · [United States v. Texas](https://www.supremecourt.gov/opinions/22pdf/22-58_i425.pdf)
+
+## Conclusion
+
+My results show that the language in these immigration arguments changed unevenly. Enforcement vocabulary was most common in the earliest group, fell in the middle group, and rose somewhat in the latest group. Human-centered vocabulary peaked in the middle group and declined afterward. The timing measures followed those same broad patterns. In the four-case written comparison, enforcement terms appeared more often in each opinion than in its oral argument.
+
+The audio examples also helped me interpret the counts. When Kagan says *person*, she is asking about the timing of apprehension in removal proceedings. When Roberts discusses parents and children, he is asking who can be affected by a visa denial. Those examples show why I read and listened to the surrounding turns before interpreting the dictionary totals. The findings describe these selected cases. Comparing more cases about the same immigration issue across periods would help test whether the pattern persists when the topic is held more comparable.
 
 ::: {.poster-source}
 Source · [Oyez oral argument audio and synchronized transcripts](https://www.oyez.org/history)
