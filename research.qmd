@@ -12,9 +12,9 @@ format:
 
 I'm interested in how people respond to political and social events, how public narratives shape those responses, and how data can help us better understand those patterns.
 
-- **Political participation:** Who gets involved, and what makes participation easier?
-- **Cities and communities:** How do local environments shape everyday choices?
-- **Data and communication:** How can a chart make a complex pattern easier to understand?
+- **Political Participation:** Examining who participates in civic and political life, what shapes engagement, and how to reduce barriers to participation.
+- **Urban Communities:** Exploring how local environments, institutions, and social conditions shape people's experiences and opportunities.
+- **Data and Visualization:** Using data analysis and visualization to uncover patterns, communicate findings, and make complex information accessible.
 
 ## Projects I'm developing
 
