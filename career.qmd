@@ -9,29 +9,35 @@ subtitle: "The work I've done and the work I'd like to try."
 
 I'm exploring opportunities that combine research, public service, and working directly with communities. I'm especially interested in learning how evidence informs decisions outside the classroom.
 
-## Data analysis strengths {#analysis-strengths}
+## Data analysis and research strengths {#analysis-strengths}
 
 :::: {.strengths-grid}
 ::: {.strength-card}
-### Linking text and audio
+### Text and audio analysis in R
 
-I paired justices’ remarks with the corresponding audio in 16 Supreme Court immigration arguments. That let me compare both how often particular words appeared and how much of the argument was spent in turns containing them.
+I paired transcripts and audio from 16 Supreme Court immigration arguments to measure how justices’ word choice and speaking time varied across cases.
 
 [Explore the immigration poster](files/from-persons-to-proceedings.html)
 :::
 
 ::: {.strength-card}
-### Explaining public opinion with survey data
+### Survey analysis and interpretation
 
-At StudyLA, I worked with Angeleno Poll data to examine how trust in local institutions, economic perceptions, and community belonging relate to views of the Los Angeles region.
+As part of a StudyLA team, I used Angeleno Poll data and predicted probabilities to examine how institutional trust and economic perceptions relate to regional pessimism.
 
 [Open the Angeleno Outlook presentation](files/AAPOOR2026.pdf)
 :::
 
 ::: {.strength-card}
-### Making data workflows reproducible
+### Reproducible R workflows
 
-At the New Mexico State Ethics Commission, I wrote R code to clean, explore, and visualize campaign finance and ethics data. I used written summaries and charts to communicate the results and documented the steps so the analysis could be repeated.
+At the New Mexico State Ethics Commission, I wrote R code to clean and explore campaign finance and ethics data. I documented the steps and presented the findings in charts and written summaries.
+:::
+
+::: {.strength-card}
+### Pairing legal research with data analysis
+
+At the New Mexico Department of Justice, I reviewed statutes, case law, and court filings to prepare case briefs and support litigation. In my Supreme Court project, I applied close reading to oral arguments and written opinions to put the vocabulary patterns I found in R in legal context.
 :::
 ::::
 
@@ -73,35 +79,13 @@ At the New Mexico State Ethics Commission, I wrote R code to clean, explore, and
 
 </details>
 
-## Skills I'm building
+## Research skills and tools
 
 <details class="portfolio-details">
-<summary>View research and analysis skills</summary>
+<summary>View research skills and tools</summary>
 
-**Research:** Designing survey-based research questions, conducting literature reviews, and communicating findings to academic and public audiences.
-
-**Data Analysis:** Working with R and STATA for data cleaning, statistical modeling, data visualization, and reproducible workflows.
-
-**Quantitative Methods:** Applying logistic regression, predicted probability analysis, and econometric methods to examine public opinion and political behavior.
-
-**Collaboration:** Contributing to team-based research projects, documenting analyses, and presenting results to diverse audiences.
-
-</details>
-
-## Programming Experience
-
-<details class="portfolio-details">
-<summary>View tools and programming experience</summary>
-
-**RStudio:** Cleaning, managing, and analyzing quantitative data in R; conducting statistical analyses; creating data visualizations; and developing reproducible research workflows.
-
-**Stata:** Cleaning and analyzing quantitative and survey data; conducting descriptive and inferential statistical analyses; and interpreting statistical results.
-
-**QGIS:** Managing and analyzing spatial data; performing attribute and spatial selections; and creating clear, publication-ready thematic maps.
-
-**GitHub:** Using Git-based version control to track changes, manage repositories, document projects, and maintain reproducible research and coding workflows.
-
-**Quarto:** Creating reproducible research reports that integrate R code, statistical results, data visualizations, and written analysis into HTML and other publication formats.
+- **Research:** Develop research questions, review literature, assist with survey fieldwork, and present findings.
+- **Tools:** R and RStudio for analysis and visualization, Stata for statistical analysis, QGIS for mapping, GitHub for version control, and Quarto for reproducible reports.
 
 </details>
 
