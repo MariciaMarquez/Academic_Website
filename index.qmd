@@ -10,11 +10,11 @@ format:
 
 :::: {.home-hero}
 ::: {.hero-copy}
-[RESEARCHER / PRE-LAW STUDENT]{.eyebrow}
+[RESEARCHER / UNDERGRADUATE]{.eyebrow}
 
 # Maricia Marquez {.display-name}
 
-[Public Opinion | Quantitative Research | Law & Policy]{.hero-subtitle}
+[Quantitative Research | Law & Policy]{.hero-subtitle}
 
 I'm an undergraduate researcher at Loyola Marymount University interested in the intersection of law, public opinion, and quantitative research. Through data-driven methods and interdisciplinary inquiry, I explore political and social questions, examine institutions, and investigate how public narratives shape our world.
 
