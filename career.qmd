@@ -35,9 +35,10 @@ At the New Mexico State Ethics Commission, I wrote R code to clean and explore c
 :::
 
 ::: {.strength-card}
-### Pairing legal research with data analysis
+### What data analysis adds to legal research
 
-At the New Mexico Department of Justice, I reviewed statutes, case law, and court filings to prepare case briefs and support litigation. In my Supreme Court project, I applied close reading to oral arguments and written opinions to put the vocabulary patterns I found in R in legal context.
+I’m interested in how data can help answer legal questions. It can show how rules are applied across cases, where outcomes differ, and which questions deserve a closer look. Reading the underlying legal sources helps put those patterns in context. I’m also interested in research as a form of advocacy. Through survey work, I’ve seen how listening to communities and documenting their experiences can inform decisions and lead to meaningful change.
+
 :::
 ::::
 
