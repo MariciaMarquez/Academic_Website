@@ -130,3 +130,50 @@ h1.display-name { font-size: clamp(3.6rem, 6.2vw, 5.6rem); line-height: 1; margi
   .nav-footer { flex-direction: column; align-items: flex-start; gap: 0; }
   .nav-footer-left, .nav-footer-right { text-align: left; padding: .5rem 0; }
 }
+
+/* Scrollable documents and expandable portfolio details. */
+.document-frame {
+  display: block;
+  width: 100%;
+  height: clamp(23rem, 65vh, 43rem);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: #fff;
+}
+.document-frame--pdf { height: clamp(26rem, 72vh, 51rem); }
+.portfolio-details {
+  margin: 0 0 1.25rem;
+  padding: .15rem .9rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.portfolio-details summary {
+  padding: .55rem 0;
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+.portfolio-details[open] summary { margin-bottom: .65rem; }
+.portfolio-details[open] .document-frame { margin-bottom: .85rem; }
+@media (max-width: 680px) {
+  .portfolio-details { padding-inline: .65rem; }
+  .document-frame, .document-frame--pdf { height: 60vh; min-height: 20rem; }
+}
+
+.contact-links { display: flex; flex-wrap: wrap; gap: .55rem; margin: .8rem 0; }
+.hero-photo .contact-links { justify-content: center; }
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .32rem .8rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.contact-link:hover { background: var(--accent); color: #fff; }
+.contact-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.contact-link svg { display: block; width: 1.05rem; height: 1.05rem; flex: none; }

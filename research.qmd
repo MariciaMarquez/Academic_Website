@@ -24,8 +24,12 @@ I'm interested in how people respond to political and social events, how public 
 
 **Question** How does war threat rhetoric influence safe-haven currency markets?
 
+<details class="portfolio-details">
+<summary>View thesis methods</summary>
+
 **Description** This project examines the relationship between geopolitical rhetoric and foreign exchange markets. Rhetoric data are merged with CHF, JPY, and USD exchange-rate data obtained from FRED and benchmarked against the Caldara and Iacoviello Geopolitical Risk (GPR) Index. Regression analysis is used to estimate the effects of geopolitical rhetoric on exchange-rate returns, while GARCH models are employed to assess its impact on exchange-rate volatility.
 
+</details>
 
 ## Completed Projects
 
@@ -37,12 +41,22 @@ I'm interested in how people respond to political and social events, how public 
 
 **Approach** I paired Oyez transcripts with the corresponding audio in 16 arguments. I used R to compare vocabulary and speaking time across 128 justice–case observations.
 
-[View the Research Poster and Play Audio Examples](files/from-persons-to-proceedings.html)
+[Open the full poster and play the audio](files/from-persons-to-proceedings.html)
+
+<details class="portfolio-details">
+<summary>Browse the poster on this page</summary>
+
+<iframe class="document-frame" src="files/from-persons-to-proceedings.html" title="From Persons to Proceedings interactive poster" loading="lazy"></iframe>
+
+</details>
 
 ### The Angeleno Outlook: Ten Years of Change in How Angelenos View the LA Region and their Place in It
 [AMERICAN ASSOCIATION FOR PUBLIC OPINION RESEARCH (AAPOR) PANEL PRESENTATION · COMPLETED]{.project-label}
 
 *Chhandosi Roy Ph.D., Alecco Walli, Maricia Marquez (Center for the Study of Los Angeles)*
+
+<details class="portfolio-details">
+<summary>View methods and findings</summary>
 
 **Description**: Used twelve years of Angeleno Poll data to examine how institutional trust, economic perceptions, and community belonging shape regional pessimism in Los Angeles.
 
@@ -54,9 +68,16 @@ I'm interested in how people respond to political and social events, how public 
 • Future research should include more longitudinal measures of attitudes toward institutions essential to a functioning democracy.<br>
 • Additional study is needed on the role of messaging and information sources in shaping public perceptions.
 
-<br>
+</details>
 
-[AAPOR 2026 StudyLA Presentation](files/AAPOOR2026.pdf)
+[Open the AAPOR presentation PDF](files/AAPOOR2026.pdf)
+
+<details class="portfolio-details">
+<summary>Browse the presentation on this page</summary>
+
+<iframe class="document-frame document-frame--pdf" src="files/AAPOOR2026.pdf#view=FitH" title="The Angeleno Outlook AAPOR presentation" loading="lazy"></iframe>
+
+</details>
 
 <!-- OPTIONAL: add a project link with [Project title](https://your-link). -->
 ### How Was Trump's Proposed Border Wall Discussed in His 2019 Tweets?
@@ -67,9 +88,14 @@ I'm interested in how people respond to political and social events, how public 
 
 **Description:** Applied dictionary-based sentiment analysis (Bing Liu lexicon) and LDA topic modeling in R to 4,469 tweets from 2019.
 
-**Research Poster**
+[Open the full research poster](files/research_poster.html)
 
-[View the Full Research Poster](files/research_poster.html)
+<details class="portfolio-details">
+<summary>Browse the poster on this page</summary>
+
+<iframe class="document-frame" src="files/research_poster.html" title="Trump border wall tweets research poster" loading="lazy"></iframe>
+
+</details>
 
 # Publications
 ### "The Consequences of Progress: An Advanced Introduction to Colm Tóibín's 'Sleep'"
