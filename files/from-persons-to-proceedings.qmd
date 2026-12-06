@@ -28,6 +28,9 @@ main.content { width: 100%; max-width: none; margin: 0 !important; }
 .poster-panel h3 { margin: .9rem 0 .4rem; font-size: 1.05rem; }
 .poster-panel p, .poster-panel blockquote { margin: .45rem 0 .85rem; }
 .poster-panel blockquote { font-size: .92rem; border-left: 3px solid #00766f; }
+.clip-transcript { margin: .45rem 0 .7rem; }
+.clip-transcript summary { cursor: pointer; color: #00665e; font-size: .92rem; }
+#argument-graphs > h2 { margin-top: 1.1rem; }
 .poster-panel audio { display: block; width: 100%; }
 .poster-panel table { font-size: .9rem; width: 100%; }
 .poster-panel img { display: block; height: auto; width: 100%; }
@@ -41,7 +44,7 @@ main.content { width: 100%; max-width: none; margin: 0 !important; }
 
 POLS 4130 Computational Social Science · Loyola Marymount University
 
-[Download the print poster (PDF)](from-persons-to-proceedings.pdf) · [Play the audio examples](#listen) · [Compare written opinions](#opinions)
+[Download the print poster (PDF)](from-persons-to-proceedings.pdf) · [Play the audio examples](#listen) · [Explore the argument graphs](#argument-graphs) · [Compare written opinions](#opinions)
 
 ::: {.poster-finding}
 **Enforcement language was most frequent in the earliest group of cases.** It rebounded after 2016, while human-centered language declined from its 2010–2016 peak.
@@ -91,9 +94,14 @@ John G. Roberts, Jr. · *Kerry v. Din* · 28:18.71–28:28.56 in the recording
 <audio controls preload="none" aria-label="Family relationships" src="from-persons-to-proceedings-audio/human-centered.wav"></audio>
 ```
 
+<details class="clip-transcript">
+<summary>Read transcript and source</summary>
+
 > Okay. So it's spouses. It's parents. I suppose it's children as well, right? If the parent is -- is the one who's being denied access, a child in the United States to be able to get --
 
 Parents and children appear in a question about visa access. [Full argument on Oyez](https://www.oyez.org/cases/2014/13-1402).
+
+</details>
 
 ### Custody and removal
 
@@ -103,9 +111,14 @@ Ruth Bader Ginsburg · *Demore v. Kim* · 55:31.35–55:40.99 in the recording
 <audio controls preload="none" aria-label="Custody and removal" src="from-persons-to-proceedings-audio/enforcement.wav"></audio>
 ```
 
+<details class="clip-transcript">
+<summary>Read transcript and source</summary>
+
 > The statute directs custody when the alien is released from criminal custody, and not at some later time, not at the time of the issuance of a removal order.
 
 Justice Ginsburg discusses when the statute requires custody. [Full argument on Oyez](https://www.oyez.org/cases/2002/01-1491).
+
+</details>
 
 ### Both dictionaries in one turn
 
@@ -115,11 +128,50 @@ Elena Kagan · *United States v. Texas* · 27:19.15–27:27.37 in the recording
 <audio controls preload="none" aria-label="Both dictionaries in one turn" src="from-persons-to-proceedings-audio/mixed-language.wav"></audio>
 ```
 
+<details class="clip-transcript">
+<summary>Read transcript and source</summary>
+
 > And the question is does this statute force you to apprehend the person once you've initiated removal proceedings as to that person.
 
 “Person” appears in the same turn as “removal.” [Full argument on Oyez](https://www.oyez.org/cases/2022/22-58).
+
+</details>
 :::
 ::::
+
+## Inside the oral arguments {#argument-graphs}
+
+:::: {.poster-grid}
+::: {.poster-panel}
+### Most frequent keywords
+
+![](argument_top_terms.png){fig-alt="Horizontal bars showing the five most frequent dictionary terms in each category across the 16 oral arguments."}
+
+Counts include only the justices’ remarks. Singular and plural forms appear as separate words.
+:::
+
+::: {.poster-panel}
+### Speaking pace by vocabulary
+
+![](argument_pace.png){fig-alt="Case-level dot plot of words per minute by vocabulary category. Median pace is about 155 for human-centered-only turns, 157 for enforcement-only turns, 165 for turns with both, and 166 for turns with neither."}
+
+Each circle shows one case and vocabulary category with at least five turns. Diamonds mark medians. The ranges overlap, and only four cases meet the cutoff for turns with both types of terms.
+:::
+
+::: {.poster-panel}
+### Waveforms of the listening examples
+
+![](poster_clip_waveforms.png){fig-alt="Three waveforms showing how the audio signal fluctuates across the Roberts, Ginsburg, and Kagan excerpts."}
+
+[Play the same three excerpts](#listen) and follow their transcripts. The waveforms show variation within each clip; recording levels may differ across cases.
+:::
+::::
+
+## Topic distribution in the three listening excerpts {#excerpt-topics}
+
+![](excerpt_topic_distribution.png){fig-alt="Stacked bars. Roberts: 100% family and visa access. Ginsburg: 62% custody and apprehension, 38% removal procedure. Kagan: 59% custody and apprehension, 41% removal procedure."}
+
+Each bar shows the share of transcript words assigned to a topic by hand. Roberts discusses family relationships in a visa case. Both Ginsburg and Kagan connect custody or apprehension to a step in the removal process. [Listen to the same excerpts](#listen) to hear those transitions.
 
 ## From oral argument to the written opinion {#opinions}
 

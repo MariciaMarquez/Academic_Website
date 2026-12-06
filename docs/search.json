@@ -270,7 +270,7 @@
     "href": "files/from-persons-to-proceedings.html",
     "title": "From Persons to Proceedings",
     "section": "",
-    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nDownload the print poster (PDF) · Play the audio examples · Compare written opinions"
+    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nDownload the print poster (PDF) · Play the audio examples · Explore the argument graphs · Compare written opinions"
   },
   {
     "objectID": "files/from-persons-to-proceedings.html#main-finding",
@@ -305,7 +305,7 @@
     "href": "files/from-persons-to-proceedings.html#listen",
     "title": "From Persons to Proceedings",
     "section": "Listen to the arguments",
-    "text": "Listen to the arguments\nThese excerpts show how the two dictionaries apply to real speaking turns.\n\nFamily relationships\nJohn G. Roberts, Jr. · Kerry v. Din · 28:18.71–28:28.56 in the recording\n\n\nOkay. So it’s spouses. It’s parents. I suppose it’s children as well, right? If the parent is – is the one who’s being denied access, a child in the United States to be able to get –\n\nParents and children appear in a question about visa access. Full argument on Oyez.\n\n\nCustody and removal\nRuth Bader Ginsburg · Demore v. Kim · 55:31.35–55:40.99 in the recording\n\n\nThe statute directs custody when the alien is released from criminal custody, and not at some later time, not at the time of the issuance of a removal order.\n\nJustice Ginsburg discusses when the statute requires custody. Full argument on Oyez.\n\n\nBoth dictionaries in one turn\nElena Kagan · United States v. Texas · 27:19.15–27:27.37 in the recording\n\n\nAnd the question is does this statute force you to apprehend the person once you’ve initiated removal proceedings as to that person.\n\n“Person” appears in the same turn as “removal.” Full argument on Oyez."
+    "text": "Listen to the arguments\nThese excerpts show how the two dictionaries apply to real speaking turns.\n\nFamily relationships\nJohn G. Roberts, Jr. · Kerry v. Din · 28:18.71–28:28.56 in the recording\n\n\n\nRead transcript and source\n\n\nOkay. So it’s spouses. It’s parents. I suppose it’s children as well, right? If the parent is – is the one who’s being denied access, a child in the United States to be able to get –\n\nParents and children appear in a question about visa access. Full argument on Oyez.\n\n\n\nCustody and removal\nRuth Bader Ginsburg · Demore v. Kim · 55:31.35–55:40.99 in the recording\n\n\n\nRead transcript and source\n\n\nThe statute directs custody when the alien is released from criminal custody, and not at some later time, not at the time of the issuance of a removal order.\n\nJustice Ginsburg discusses when the statute requires custody. Full argument on Oyez.\n\n\n\nBoth dictionaries in one turn\nElena Kagan · United States v. Texas · 27:19.15–27:27.37 in the recording\n\n\n\nRead transcript and source\n\n\nAnd the question is does this statute force you to apprehend the person once you’ve initiated removal proceedings as to that person.\n\n“Person” appears in the same turn as “removal.” Full argument on Oyez."
   },
   {
     "objectID": "files/from-persons-to-proceedings.html#what-the-comparison-captures",
@@ -320,5 +320,19 @@
     "title": "From Persons to Proceedings",
     "section": "From oral argument to the written opinion",
     "text": "From oral argument to the written opinion\nFor the four cases in my original proposal, I applied the same dictionaries to the justices’ oral remarks and the lead written opinions. I excluded the syllabi and separate opinions. The figures report matches per 1,000 words so documents of different lengths can be compared.\nEnforcement vocabulary appeared more frequently in the written opinion in all four cases. The largest gap was in Arizona v. United States, where the rate rose from 8.7 in oral argument to 20.6 in the opinion. Human-centered language varied by case. The two formats serve different purposes, and this four-case comparison is exploratory.\n\n\nOral argument versus written opinion\n\n\n\nMost frequent dictionary terms in the opinions\n\n\n\nWritten opinion sources · Arizona v. United States · DHS v. Regents · Biden v. Texas · United States v. Texas\n\nSource · Oyez oral argument audio and synchronized transcripts"
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#argument-graphs",
+    "href": "files/from-persons-to-proceedings.html#argument-graphs",
+    "title": "From Persons to Proceedings",
+    "section": "Inside the oral arguments",
+    "text": "Inside the oral arguments\n\n\nMost frequent keywords\n\nCounts include only the justices’ remarks. Singular and plural forms appear as separate words.\n\n\nSpeaking pace by vocabulary\n\nEach circle shows one case and vocabulary category with at least five turns. Diamonds mark medians. The ranges overlap, and only four cases meet the cutoff for turns with both types of terms.\n\n\nWaveforms of the listening examples\n\nPlay the same three excerpts and follow their transcripts. The waveforms show variation within each clip; recording levels may differ across cases."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#excerpt-topics",
+    "href": "files/from-persons-to-proceedings.html#excerpt-topics",
+    "title": "From Persons to Proceedings",
+    "section": "Topic distribution in the three listening excerpts",
+    "text": "Topic distribution in the three listening excerpts\n\nEach bar shows the share of transcript words assigned to a topic by hand. Roberts discusses family relationships in a visa case. Both Ginsburg and Kagan connect custody or apprehension to a step in the removal process. Listen to the same excerpts to hear those transitions."
   }
 ]
