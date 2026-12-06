@@ -44,7 +44,7 @@ main.content { width: 100%; max-width: none; margin: 0 !important; }
 
 POLS 4130 Computational Social Science · Loyola Marymount University
 
-[Play the audio examples](#listen) · [Explore the argument graphs](#argument-graphs) · [Compare written opinions](#opinions)
+[Play the audio examples](#listen) · [Explore the argument graphs](#argument-graphs) · [Compare written opinions](#opinions) · [Sources](#sources)
 
 ::: {.poster-finding}
 **Enforcement language was most frequent in the earliest group of cases.** It rebounded after 2016, while human-centered language declined from its 2010–2016 peak.
@@ -54,11 +54,11 @@ POLS 4130 Computational Social Science · Loyola Marymount University
 ::: {.poster-panel}
 ## Question and data
 
-How did justices’ language change across immigration oral arguments? I examined 16 Oyez arguments, 2,437 aligned speaking turns, and 128 justice–case pairs.
+How did Supreme Court justices’ language change across immigration oral arguments? I examined 16 oral arguments, 2,437 aligned speaking turns, and 128 justice–case pairs.
 
 ## How text and audio connect
 
-In R, I counted terms such as *family* and *rights*, and *custody* and *removal*. I used the same turns’ audio intervals to measure how much time justices spent speaking in turns with a dictionary match. Turns with both kinds of words contribute to both audio shares.
+In analyzing the text, I counted terms such as *family* and *rights*, and *custody* and *removal*. I used the same turns’ audio intervals to measure how much time justices spent speaking in turns with a dictionary match. Turns with both kinds of words contribute to both audio shares.
 
 ## What the comparison captures
 
@@ -203,6 +203,42 @@ My results show that the language in these immigration arguments changed unevenl
 
 The audio examples also helped me interpret the counts. When Kagan says *person*, she is asking about the timing of apprehension in removal proceedings. When Roberts discusses parents and children, he is asking who can be affected by a visa denial. Those examples show why I read and listened to the surrounding turns before interpreting the dictionary totals. The findings describe these selected cases. Comparing more cases about the same immigration issue across periods would help test whether the pattern persists when the topic is held more comparable.
 
-::: {.poster-source}
-Source · [Oyez oral argument audio and synchronized transcripts](https://www.oyez.org/history)
+## Sources {#sources}
+
+[Oyez oral argument audio and synchronized transcripts](https://www.oyez.org/history)
+
+Cases are grouped by oral argument year. Asterisks mark the four cases also included in the written-opinion comparison.
+
+:::: {.poster-grid}
+::: {.poster-panel}
+### 2003–2009
+
+- [Demore v. Kim](https://www.oyez.org/cases/2002/01-1491) (2003)
+- [Jama v. Immigration and Customs Enforcement](https://www.oyez.org/cases/2004/03-674) (2004)
+- [Clark v. Martinez](https://www.oyez.org/cases/2004/03-878) (2004)
+- [Gonzales v. Duenas-Alvarez](https://www.oyez.org/cases/2006/05-1629) (2006)
+- [Negusie v. Holder](https://www.oyez.org/cases/2008/07-499) (2008)
 :::
+
+::: {.poster-panel}
+### 2010–2016
+
+- [Carachuri-Rosendo v. Holder](https://www.oyez.org/cases/2009/09-60) (2010)
+- [Arizona v. United States](https://www.oyez.org/cases/2011/11-182) (2012) \*
+- [Moncrieffe v. Holder](https://www.oyez.org/cases/2012/11-702) (2012)
+- [Scialabba v. Cuellar De Osorio](https://www.oyez.org/cases/2013/12-930) (2013)
+- [Kerry v. Din](https://www.oyez.org/cases/2014/13-1402) (2015)
+:::
+
+::: {.poster-panel}
+### 2017–2023
+
+- [Maslenjak v. United States](https://www.oyez.org/cases/2016/16-309) (2017)
+- [Department of Homeland Security v. Regents of the University of California](https://www.oyez.org/cases/2019/18-587) (2019) \*
+- [United States v. Sineneng-Smith](https://www.oyez.org/cases/2019/19-67) (2020)
+- [Biden v. Texas](https://www.oyez.org/cases/2021/21-954) (2022) \*
+- [United States v. Texas](https://www.oyez.org/cases/2022/22-58) (2022) \*
+- [United States v. Hansen](https://www.oyez.org/cases/2022/22-179) (2023)
+:::
+
+::::

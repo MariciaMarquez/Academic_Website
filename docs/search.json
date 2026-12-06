@@ -270,7 +270,7 @@
     "href": "files/from-persons-to-proceedings.html",
     "title": "From Persons to Proceedings",
     "section": "",
-    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nPlay the audio examples · Explore the argument graphs · Compare written opinions"
+    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nPlay the audio examples · Explore the argument graphs · Compare written opinions · Sources"
   },
   {
     "objectID": "files/from-persons-to-proceedings.html#main-finding",
@@ -284,14 +284,14 @@
     "href": "files/from-persons-to-proceedings.html#question-and-data",
     "title": "From Persons to Proceedings",
     "section": "Question and data",
-    "text": "Question and data\nHow did justices’ language change across immigration oral arguments? I examined 16 Oyez arguments, 2,437 aligned speaking turns, and 128 justice–case pairs."
+    "text": "Question and data\nHow did Supreme Court justices’ language change across immigration oral arguments? I examined 16 oral arguments, 2,437 aligned speaking turns, and 128 justice–case pairs."
   },
   {
     "objectID": "files/from-persons-to-proceedings.html#how-text-and-audio-connect",
     "href": "files/from-persons-to-proceedings.html#how-text-and-audio-connect",
     "title": "From Persons to Proceedings",
     "section": "How text and audio connect",
-    "text": "How text and audio connect\nIn R, I counted terms such as family and rights, and custody and removal. I used the same turns’ audio intervals to measure how much time justices spent speaking in turns with a dictionary match. Turns with both kinds of words contribute to both audio shares."
+    "text": "How text and audio connect\nIn analyzing the text, I counted terms such as family and rights, and custody and removal. I used the same turns’ audio intervals to measure how much time justices spent speaking in turns with a dictionary match. Turns with both kinds of words contribute to both audio shares."
   },
   {
     "objectID": "files/from-persons-to-proceedings.html#results",
@@ -340,6 +340,13 @@
     "href": "files/from-persons-to-proceedings.html#conclusion",
     "title": "From Persons to Proceedings",
     "section": "Conclusion",
-    "text": "Conclusion\nMy results show that the language in these immigration arguments changed unevenly. Enforcement vocabulary was most common in the earliest group, fell in the middle group, and rose somewhat in the latest group. Human-centered vocabulary peaked in the middle group and declined afterward. The timing measures followed those same broad patterns. In the four-case written comparison, enforcement terms appeared more often in each opinion than in its oral argument.\nThe audio examples also helped me interpret the counts. When Kagan says person, she is asking about the timing of apprehension in removal proceedings. When Roberts discusses parents and children, he is asking who can be affected by a visa denial. Those examples show why I read and listened to the surrounding turns before interpreting the dictionary totals. The findings describe these selected cases. Comparing more cases about the same immigration issue across periods would help test whether the pattern persists when the topic is held more comparable.\n\nSource · Oyez oral argument audio and synchronized transcripts"
+    "text": "Conclusion\nMy results show that the language in these immigration arguments changed unevenly. Enforcement vocabulary was most common in the earliest group, fell in the middle group, and rose somewhat in the latest group. Human-centered vocabulary peaked in the middle group and declined afterward. The timing measures followed those same broad patterns. In the four-case written comparison, enforcement terms appeared more often in each opinion than in its oral argument.\nThe audio examples also helped me interpret the counts. When Kagan says person, she is asking about the timing of apprehension in removal proceedings. When Roberts discusses parents and children, he is asking who can be affected by a visa denial. Those examples show why I read and listened to the surrounding turns before interpreting the dictionary totals. The findings describe these selected cases. Comparing more cases about the same immigration issue across periods would help test whether the pattern persists when the topic is held more comparable."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#sources",
+    "href": "files/from-persons-to-proceedings.html#sources",
+    "title": "From Persons to Proceedings",
+    "section": "Sources",
+    "text": "Sources\nOyez oral argument audio and synchronized transcripts\nCases are grouped by oral argument year. Asterisks mark the four cases also included in the written-opinion comparison.\n\n\n2003–2009\n\nDemore v. Kim (2003)\nJama v. Immigration and Customs Enforcement (2004)\nClark v. Martinez (2004)\nGonzales v. Duenas-Alvarez (2006)\nNegusie v. Holder (2008)\n\n\n\n2010–2016\n\nCarachuri-Rosendo v. Holder (2010)\nArizona v. United States (2012) *\nMoncrieffe v. Holder (2012)\nScialabba v. Cuellar De Osorio (2013)\nKerry v. Din (2015)\n\n\n\n2017–2023\n\nMaslenjak v. United States (2017)\nDepartment of Homeland Security v. Regents of the University of California (2019) *\nUnited States v. Sineneng-Smith (2020)\nBiden v. Texas (2022) *\nUnited States v. Texas (2022) *\nUnited States v. Hansen (2023)"
   }
 ]
