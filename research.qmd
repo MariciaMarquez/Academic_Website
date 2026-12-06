@@ -37,7 +37,7 @@ I'm interested in how people respond to political and social events, how public 
 
 **Approach** I paired Oyez transcripts with the corresponding audio in 16 arguments. I used R to compare vocabulary and speaking time across 128 justice–case observations.
 
-[View the Research Poster and Play Audio Examples](files/from-persons-to-proceedings.html) · [Download the Poster (PDF)](files/from-persons-to-proceedings.pdf)
+[View the Research Poster and Play Audio Examples](files/from-persons-to-proceedings.html)
 
 ### The Angeleno Outlook: Ten Years of Change in How Angelenos View the LA Region and their Place in It
 [AMERICAN ASSOCIATION FOR PUBLIC OPINION RESEARCH (AAPOR) PANEL PRESENTATION · COMPLETED]{.project-label}

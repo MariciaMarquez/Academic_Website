@@ -44,7 +44,7 @@ main.content { width: 100%; max-width: none; margin: 0 !important; }
 
 POLS 4130 Computational Social Science · Loyola Marymount University
 
-[Download the print poster (PDF)](from-persons-to-proceedings.pdf) · [Play the audio examples](#listen) · [Explore the argument graphs](#argument-graphs) · [Compare written opinions](#opinions)
+[Play the audio examples](#listen) · [Explore the argument graphs](#argument-graphs) · [Compare written opinions](#opinions)
 
 ::: {.poster-finding}
 **Enforcement language was most frequent in the earliest group of cases.** It rebounded after 2016, while human-centered language declined from its 2010–2016 peak.
