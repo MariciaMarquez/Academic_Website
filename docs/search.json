@@ -369,5 +369,12 @@
     "title": "Profession & career",
     "section": "Résumé",
     "text": "Résumé\nOpen résumé PDF"
+  },
+  {
+    "objectID": "career.html#analysis-strengths",
+    "href": "career.html#analysis-strengths",
+    "title": "Profession & career",
+    "section": "Data analysis strengths",
+    "text": "Data analysis strengths\n\n\nLinking text and audio\nI paired justices’ remarks with the corresponding audio in 16 Supreme Court immigration arguments. That let me compare both how often particular words appeared and how much of the argument was spent in turns containing them.\nExplore the immigration poster\n\n\nExplaining public opinion with survey data\nAt StudyLA, I worked with Angeleno Poll data to examine how trust in local institutions, economic perceptions, and community belonging relate to views of the Los Angeles region.\nOpen the Angeleno Outlook presentation\n\n\nMaking data workflows reproducible\nAt the New Mexico State Ethics Commission, I wrote R code to clean, explore, and visualize campaign finance and ethics data. I used written summaries and charts to communicate the results and documented the steps so the analysis could be repeated."
   }
 ]

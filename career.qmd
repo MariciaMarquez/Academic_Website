@@ -9,6 +9,32 @@ subtitle: "The work I've done and the work I'd like to try."
 
 I'm exploring opportunities that combine research, public service, and working directly with communities. I'm especially interested in learning how evidence informs decisions outside the classroom.
 
+## Data analysis strengths {#analysis-strengths}
+
+:::: {.strengths-grid}
+::: {.strength-card}
+### Linking text and audio
+
+I paired justices’ remarks with the corresponding audio in 16 Supreme Court immigration arguments. That let me compare both how often particular words appeared and how much of the argument was spent in turns containing them.
+
+[Explore the immigration poster](files/from-persons-to-proceedings.html)
+:::
+
+::: {.strength-card}
+### Explaining public opinion with survey data
+
+At StudyLA, I worked with Angeleno Poll data to examine how trust in local institutions, economic perceptions, and community belonging relate to views of the Los Angeles region.
+
+[Open the Angeleno Outlook presentation](files/AAPOOR2026.pdf)
+:::
+
+::: {.strength-card}
+### Making data workflows reproducible
+
+At the New Mexico State Ethics Commission, I wrote R code to clean, explore, and visualize campaign finance and ethics data. I used written summaries and charts to communicate the results and documented the steps so the analysis could be repeated.
+:::
+::::
+
 ## Résumé {#resume}
 
 [Open résumé PDF](files/2026_MariciaMarquez_Resume.pdf)
