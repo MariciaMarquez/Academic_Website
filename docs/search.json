@@ -242,7 +242,7 @@
     "href": "files/from-persons-to-proceedings.html",
     "title": "From Persons to Proceedings",
     "section": "",
-    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nPlay the audio examples · Explore the argument graphs · Compare written opinions · Sources"
+    "text": "POLS 4130 Computational Social Science · Loyola Marymount University\nPlay the audio examples · Explore the argument graphs · Compare written opinions · Sentiment · Sources"
   },
   {
     "objectID": "files/from-persons-to-proceedings.html#main-finding",
@@ -355,5 +355,12 @@
     "title": "Profession & career",
     "section": "Research skills and tools",
     "text": "Research skills and tools\n\n\nView research skills and tools\n\n\nResearch: Develop research questions, review literature, assist with survey fieldwork, and present findings.\nTools: R and RStudio for analysis and visualization, Stata for statistical analysis, QGIS for mapping, GitHub for version control, and Quarto for reproducible reports."
+  },
+  {
+    "objectID": "files/from-persons-to-proceedings.html#sentiment",
+    "href": "files/from-persons-to-proceedings.html#sentiment",
+    "title": "From Persons to Proceedings",
+    "section": "Sentiment in oral argument",
+    "text": "Sentiment in oral argument\n\n\nDictionary scores by period\n\n\n\n\nSentiment Score\nThe Bing Liu word dictionary analyzed sentiment. Each positive match adds one point and each negative match subtracts one. If a word like not or never appears within the two preceding words of the same speaking turn, the rule flips the match’s score. For each case, the net score per 1,000 words spoken by justices was reported. The case scores were then averaged within each period so each case contributes equally.\n\n\nSentiment Findings\nThe mean scores were +2.0, +3.4, and +3.1 per 1,000 words. In the middle period, positive matches outnumbered negative matches by about three per 1,000 words after the negation rule. The average dipped slightly in the latest period. These are small differences, and the dictionary matched only about 4–5% of words in each period.\n\n\nLegal Context Matters\nIn the Ginsburg excerpt, criminal adds a negative point because it appears in the phrase criminal custody. Here, the phrase describes a legal status. The sentiment graph measures positive and negative word matches. The human-centered and enforcement graphs measure a different feature: the kinds of words the justices used to discuss people and legal procedures."
   }
 ]

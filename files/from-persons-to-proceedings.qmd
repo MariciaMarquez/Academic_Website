@@ -44,7 +44,7 @@ main.content { width: 100%; max-width: none; margin: 0 !important; }
 
 POLS 4130 Computational Social Science · Loyola Marymount University
 
-[Play the audio examples](#listen) · [Explore the argument graphs](#argument-graphs) · [Compare written opinions](#opinions) · [Sources](#sources)
+[Play the audio examples](#listen) · [Explore the argument graphs](#argument-graphs) · [Compare written opinions](#opinions) · [Sentiment](#sentiment) · [Sources](#sources)
 
 ::: {.poster-finding}
 **Enforcement language was most frequent in the earliest group of cases.** It rebounded after 2016, while human-centered language declined from its 2010–2016 peak.
@@ -201,6 +201,30 @@ For the four cases, the analysis applies dictionaries to the justices’ oral re
 ::::
 
 **Written opinion sources** · [Arizona v. United States](https://www.law.cornell.edu/supct/pdf/11-182.pdf) · [DHS v. Regents](https://www.supremecourt.gov/opinions/19pdf/18-587_5ifl.pdf) · [Biden v. Texas](https://www.supremecourt.gov/opinions/21pdf/21-954_7l48.pdf) · [United States v. Texas](https://www.supremecourt.gov/opinions/22pdf/22-58_i425.pdf)
+
+## Sentiment in oral argument {#sentiment}
+
+:::: {.opinion-grid}
+::: {.poster-panel}
+### Dictionary scores by period
+
+![](argument_sentiment.png){fig-alt="Bar chart of mean case net sentiment per 1,000 words. Scores were +2.0 in 2003–2009, +3.4 in 2010–2016, and +3.1 in 2017–2023."}
+:::
+
+::: {.poster-panel}
+### Sentiment Score
+
+The Bing Liu word dictionary analyzed sentiment. Each positive match adds one point and each negative match subtracts one. If a word like *not* or *never* appears within the two preceding words of the same speaking turn, the rule flips the match’s score. For each case, the net score per 1,000 words spoken by justices was reported. The case scores were then averaged within each period so each case contributes equally.
+
+### Sentiment Findings
+
+The mean scores were **+2.0, +3.4, and +3.1** per 1,000 words. In the middle period, positive matches outnumbered negative matches by about three per 1,000 words after the negation rule. The average dipped slightly in the latest period. These are small differences, and the dictionary matched only about 4–5% of words in each period.
+
+### Legal Context Matters
+
+In the [Ginsburg excerpt](#custody-and-removal), *criminal* adds a negative point because it appears in the phrase *criminal custody*. Here, the phrase describes a legal status. The sentiment graph measures positive and negative word matches. The human-centered and enforcement graphs measure a different feature: the kinds of words the justices used to discuss people and legal procedures.
+:::
+::::
 
 ## Conclusion
 
